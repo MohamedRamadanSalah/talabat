@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619557532512",
+    "project_id": "talabat-b271f",
+    "storage_bucket": "talabat-b271f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619557532512:android:86007ce60994e5d954e405",
+        "android_client_info": {
+          "package_name": "com.example.talabat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh4YqGERb7pAaz_GBXyasAv1G4HV2MLgE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
